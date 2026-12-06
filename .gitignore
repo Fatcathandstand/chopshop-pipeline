@@ -1,0 +1,16 @@
+# 运行时产物
+0_0/
+temp/
+*.log
+*.tmp
+nohup.out
+
+# Word 锁文件
+~$*
+
+# 第三方二进制（自行安装 pandoc，不随仓库分发）
+pandoc.exe
+Tools/pandoc.exe
+
+# 本地配置
+config.local.ps1
